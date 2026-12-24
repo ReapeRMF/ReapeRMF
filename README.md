@@ -2,6 +2,8 @@
 
 Modular, standalone, idempotent automation that builds an offline bastion, discovers bare-metal hardware over PXE, lets you configure the cluster in a web UI, and installs OpenShift — with or without working iLO/iDRAC BMCs.
 
+> **Want everything in one place?** Start with **[ReapeRMF/ocp-airgap-suite](https://github.com/ReapeRMF/ocp-airgap-suite)** — one URL that pulls all 5 repositories together via Git submodules (`git clone --recurse-submodules`) or the no-Git `./fetch-all.sh` helper, plus beginner walkthroughs ([Start Here](https://github.com/ReapeRMF/ocp-airgap-suite/blob/main/docs/START_HERE.md), [Architecture](https://github.com/ReapeRMF/ocp-airgap-suite/blob/main/docs/ARCHITECTURE.md), and [Cheat Sheet](https://github.com/ReapeRMF/ocp-airgap-suite/blob/main/docs/CHEAT_SHEET.md)). Or grab any single repository below standalone.
+
 ## How it fits together
 
 ```mermaid
@@ -19,6 +21,7 @@ Bastion Media -> PXE Hardware Discovery -> Web UI (:3003) -> OpenShift Cluster
 
 | Repository | Its job |
 | --- | --- |
+| [ocp-airgap-suite](https://github.com/ReapeRMF/ocp-airgap-suite) | **All-in-one umbrella repo** — pulls all 5 repos via HTTPS submodules or `./fetch-all.sh`, plus beginner `docs/`. |
 | [btb-public](https://github.com/ReapeRMF/btb-public) | Offline bastion ISO builder and OpenShift installer roles (public, sanitized bastion/builder Ansible automation). |
 | [ocp-airgap](https://github.com/ReapeRMF/ocp-airgap) | PXE/iPXE hardware discovery Ansible collection (`reapermf.ocp_discovery`), plus the [Field Handbook](https://github.com/ReapeRMF/ocp-airgap/blob/main/docs/FIELD_HANDBOOK.md). |
 | [ocp-metal-ui](https://github.com/ReapeRMF/ocp-metal-ui) | Web UI (`:3003`) to review discovered hosts, map NICs and disks, and generate install configs. |
@@ -27,6 +30,6 @@ Bastion Media -> PXE Hardware Discovery -> Web UI (:3003) -> OpenShift Cluster
 
 ## New to Git or Linux? Start here
 
-Start with the [Field Handbook](https://github.com/ReapeRMF/ocp-airgap/blob/main/docs/FIELD_HANDBOOK.md). It walks through the whole pipeline in plain English, step by step.
+Start with **[ocp-airgap-suite](https://github.com/ReapeRMF/ocp-airgap-suite)** (especially [Start Here](https://github.com/ReapeRMF/ocp-airgap-suite/blob/main/docs/START_HERE.md)) or the full [Field Handbook](https://github.com/ReapeRMF/ocp-airgap/blob/main/docs/FIELD_HANDBOOK.md). Both walk through the pipeline in plain English, step by step.
 
 Every repository above also has a plain-English **Start Here / Download ZIP** box near the top of its README, so you can download and use it without knowing Git.
