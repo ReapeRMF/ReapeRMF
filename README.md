@@ -19,7 +19,7 @@ Bastion Media -> PXE Hardware Discovery -> Web UI (:3003) -> OpenShift Cluster
 
 | Repository | Its job |
 | --- | --- |
-| `btb-public` *(publishing shortly)* | Offline bastion ISO builder and OpenShift installer roles. The scrubbed public export is staged for release. |
+| [btb-public](https://github.com/ReapeRMF/btb-public) | Offline bastion ISO builder and OpenShift installer roles (public, sanitized bastion/builder Ansible automation). |
 | [ocp-airgap](https://github.com/ReapeRMF/ocp-airgap) | PXE/iPXE hardware discovery Ansible collection (`reapermf.ocp_discovery`), plus the [Field Handbook](https://github.com/ReapeRMF/ocp-airgap/blob/main/docs/FIELD_HANDBOOK.md). |
 | [ocp-metal-ui](https://github.com/ReapeRMF/ocp-metal-ui) | Web UI (`:3003`) to review discovered hosts, map NICs and disks, and generate install configs. |
 | [ocp-bastion-bootc](https://github.com/ReapeRMF/ocp-bastion-bootc) | Immutable `bootc` bastion container and ISO builder (a modern alternative to kickstart). |
